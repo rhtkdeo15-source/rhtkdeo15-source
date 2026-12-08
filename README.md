@@ -85,6 +85,7 @@
 - 계정 찾기 — 휴대폰 본인인증 기반 아이디 찾기 및 비밀번호 재설정
 
 [![Project](https://img.shields.io/badge/DADA-Project_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ensh12621/dada)
+[![Portfolio](https://img.shields.io/badge/Portfolio-PDF-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/rhtkdeo15-source/rhtkdeo15-source/blob/main/DADA_Portfolio_KoSangDae.pdf)
 
 <br>
 
