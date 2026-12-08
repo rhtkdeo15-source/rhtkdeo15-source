@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220">
+  <rect width="600" height="220" rx="12" fill="#1a1b27"/>
+
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="32" font-size="18" font-weight="bold" fill="#7aa2f7">DADA Project Languages</text>
+
+    <text x="30" y="65" font-size="14" fill="#c0caf5">Java</text>
+    <text x="570" y="65" font-size="14" fill="#c0caf5" text-anchor="end">81.1%</text>
+    <rect x="30" y="76" width="540" height="12" rx="6" fill="#30374d"/>
+    <rect x="30" y="76" width="437.94" height="12" rx="6" fill="#b07219"/>
+
+    <text x="30" y="120" font-size="14" fill="#c0caf5">CSS</text>
+    <text x="570" y="120" font-size="14" fill="#c0caf5" text-anchor="end">16.5%</text>
+    <rect x="30" y="131" width="540" height="12" rx="6" fill="#30374d"/>
+    <rect x="30" y="131" width="89.1" height="12" rx="6" fill="#9365cd"/>
+
+    <text x="30" y="175" font-size="14" fill="#c0caf5">JavaScript</text>
+    <text x="570" y="175" font-size="14" fill="#c0caf5" text-anchor="end">2.4%</text>
+    <rect x="30" y="186" width="540" height="12" rx="6" fill="#30374d"/>
+    <rect x="30" y="186" width="12.96" height="12" rx="6" fill="#f1e05a"/>
+  </g>
+</svg>
